@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisan Sahayak (Farmer Helper)</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-leaf"></i> Kisan Sahayak</h1>
+            <p>Multilingual Agricultural Assistant</p>
+        </div>
+
+        <div class="controls">
+            <label for="language-select">Select Language:</label>
+            <select id="language-select">
+                <option value="en-EN">English</option>
+                <option value="hi-IN">Hindi (हिन्दी)</option>
+                <option value="mr-IN">Marathi (मराठी)</option>
+                <option value="ta-IN">Tamil (தமிழ்)</option>
+                <option value="te-IN">Telugu (తెలుగు)</option>
+                <option value="gu-IN">Gujarati (ગુજરાતી)</option>
+                <option value="kn-IN">Kannada (ಕನ್ನಡ)</option>
+                <option value="bn-IN">Bengali (বাংলা)</option>
+                <option value="ml-IN">Malayalam (മലയാളം)</option>
+            </select>
+        </div>
+
+        <div class="chat-box" id="chat-box">
+            <div class="message bot-message" id="welcome-message">
+                Namaste! I am your farming assistant. Ask me about crops, weather, or pests. You can type or click the mic to speak.
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type your query here...">
+            <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            <button id="mic-btn"><i class="fas fa-microphone"></i></button>
+            <button id="stop-speech-btn" title="Stop speaking"><i class="fas fa-stop"></i></button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
